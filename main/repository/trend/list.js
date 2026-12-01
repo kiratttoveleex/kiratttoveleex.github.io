@@ -55,4 +55,5 @@ scoreData = [
 	{date: "26-11-27", score: 433},
 	{date: "26-11-28", score: 433},
 	{date: "26-11-29", score: 433},
+	{date: "26-11-30", score: 433},
 ];
